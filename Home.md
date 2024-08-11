@@ -39,7 +39,7 @@ The lamps are not displayed in non-packed mode
 
 # Display combinators
 
-It is now possible to add special display combinators inside a processor. The display can be inside or outside the processor (in packed mode)
+It is now possible to add special display combinators inside a processor. The display can be inside or outside the processor (in packed or non-packed mode)
 It includes:
 
 - a combinator to display the value of a signal
